@@ -1,6 +1,6 @@
 {
     "name": "cloudtak-plugin-terrain-data-downloader",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "type": "module",
     "description": "CloudTAK plugin (admin only): download US state terrain and customizable OSM snapping data and import them as CloudTAK hosted tilesets, with default terrain/snapping options",
     "license": "AGPL-3.0-only",
@@ -8,6 +8,7 @@
         "minVersion": "14.4.1"
     },
     "scripts": {
+        "test": "node test/route-security.test.mjs",
         "verify": "bash verify-cloudtak.sh",
         "build:bundle": "vite build --config vite.bundle.config.ts",
         "bundle": "npm run build:bundle && node scripts/bundle.mjs"
